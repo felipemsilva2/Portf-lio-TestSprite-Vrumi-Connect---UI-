@@ -1,0 +1,152 @@
+{
+  "tech_stack": [
+    "TypeScript",
+    "React 18",
+    "Vite",
+    "TailwindCSS",
+    "Radix UI",
+    "React Query",
+    "React Router DOM",
+    "Supabase (PostgreSQL)",
+    "Supabase Edge Functions (Deno)",
+    "Stripe API",
+    "Google Gemini AI"
+  ],
+  "features": [
+    {
+      "name": "Authentication System",
+      "description": "Complete authentication system with email/password, Google OAuth, password recovery, and session management using Supabase Auth",
+      "files": [
+        "src/pages/Auth.tsx",
+        "src/hooks/useAuth.ts",
+        "src/integrations/supabase/client.ts"
+      ]
+    },
+    {
+      "name": "Subscription and Payment System",
+      "description": "Subscription management with Stripe integration, supporting credit card and PIX payments, trial periods, and subscription status management",
+      "files": [
+        "src/pages/Pricing.tsx",
+        "src/components/subscription/SubscriptionPlans.tsx",
+        "src/hooks/useSubscription.ts",
+        "supabase/functions/create-checkout/index.ts",
+        "supabase/functions/stripe-webhook/index.ts"
+      ]
+    },
+    {
+      "name": "Study Room with PDF Reader",
+      "description": "Interactive study room with integrated PDF reader, text selection, annotation capabilities, and AI-powered assistance for studying",
+      "files": [
+        "src/pages/StudyRoom.tsx",
+        "src/components/study/PDFReader.tsx",
+        "src/components/study/StudyChat.tsx"
+      ]
+    },
+    {
+      "name": "Flashcard System",
+      "description": "Comprehensive flashcard system with spaced repetition algorithm, performance tracking, AI-generated cards, and community sharing",
+      "files": [
+        "src/pages/Flashcards.tsx",
+        "src/components/flashcards/FlashcardDeck.tsx",
+        "src/components/flashcards/SmartStudy.tsx",
+        "src/hooks/useFlashcards.ts"
+      ]
+    },
+    {
+      "name": "Quiz System",
+      "description": "Quiz system with multiple-choice questions, timers, immediate feedback, personalized quiz generation based on user errors, and category-based analytics",
+      "files": [
+        "src/pages/Quiz.tsx",
+        "src/components/quiz/QuizSession.tsx",
+        "src/components/quiz/QuizResults.tsx",
+        "src/hooks/useQuiz.ts"
+      ]
+    },
+    {
+      "name": "Traffic Signs Library",
+      "description": "Complete database of Brazilian traffic signs with categorization, search and filter capabilities, detailed descriptions and high-quality images",
+      "files": [
+        "src/pages/TrafficSigns.tsx",
+        "src/components/traffic-signs/SignsGrid.tsx",
+        "src/components/traffic-signs/SignDetail.tsx",
+        "supabase/functions/import-traffic-signs/index.ts"
+      ]
+    },
+    {
+      "name": "AI Chat Assistant",
+      "description": "24/7 AI-powered chat assistant for answering questions about traffic laws, explaining signs, and providing personalized study tips using Google Gemini",
+      "files": [
+        "src/components/study/StudyChat.tsx",
+        "src/services/ai/geminiService.ts",
+        "supabase/functions/ai-chat/index.ts"
+      ]
+    },
+    {
+      "name": "Admin Dashboard",
+      "description": "Comprehensive admin panel for user management, content management, subscription control, analytics, and system monitoring",
+      "files": [
+        "src/AdminApp.tsx",
+        "src/pages/admin/UserManagement.tsx",
+        "src/pages/admin/Analytics.tsx",
+        "src/pages/admin/ContentManagement.tsx",
+        "src/hooks/useIsAdmin.ts"
+      ]
+    },
+    {
+      "name": "User Profile Management",
+      "description": "User profile with avatar upload, personal information editing, notification preferences, and subscription management",
+      "files": [
+        "src/pages/Profile.tsx",
+        "src/components/profile/ProfileSettings.tsx",
+        "src/components/profile/AvatarUpload.tsx"
+      ]
+    },
+    {
+      "name": "Landing Page",
+      "description": "Public-facing landing page with feature showcase, pricing information, testimonials, and call-to-action for new user registration",
+      "files": [
+        "src/pages/Index.tsx",
+        "src/components/landing/Hero.tsx",
+        "src/components/landing/Features.tsx",
+        "src/components/landing/PricingSection.tsx"
+      ]
+    },
+    {
+      "name": "Notification System",
+      "description": "Push and email notification system for study reminders, content updates, subscription alerts, and security notifications",
+      "files": [
+        "src/components/notifications/NotificationCenter.tsx",
+        "src/hooks/useNotifications.ts",
+        "supabase/functions/send-notification/index.ts"
+      ]
+    },
+    {
+      "name": "PWA Support",
+      "description": "Progressive Web App functionality with offline support, service worker caching, install prompts, and update management",
+      "files": [
+        "src/components/PWAInstallPrompt.tsx",
+        "src/hooks/usePWA.ts",
+        "vite.config.ts"
+      ]
+    },
+    {
+      "name": "Community Features",
+      "description": "Social features including content sharing, user following, rating and commenting on shared flashcards, and gamification with points and rankings",
+      "files": [
+        "src/pages/Community.tsx",
+        "src/components/community/SharedContent.tsx",
+        "src/components/community/Leaderboard.tsx"
+      ]
+    },
+    {
+      "name": "Analytics and Reporting",
+      "description": "User progress tracking, performance analytics, study time monitoring, category-based insights, and exportable reports",
+      "files": [
+        "src/pages/Analytics.tsx",
+        "src/components/analytics/ProgressChart.tsx",
+        "src/components/analytics/PerformanceMetrics.tsx",
+        "src/hooks/useAnalytics.ts"
+      ]
+    }
+  ]
+}
